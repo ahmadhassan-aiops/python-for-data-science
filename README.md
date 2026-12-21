@@ -1,6 +1,16 @@
 # Python Basics
 
-This repository provides an introduction to Python programming, covering essential topics and concepts. Below is an outline of the key topics covered:
+This repository provides an introduction to Python programming, covering essential topics and concepts.
+
+| # | Notebook | Topics |
+|---|---|---|
+| 1 | [Python Basic Concepts](Python_Basic_Concepts.ipynb) | Sections 1 to 14 |
+| 2 | [Strings and Container Data Types](Strings_and_Container_data_types.ipynb) | Section 15 |
+| 3 | [Python Functions](Python_functions.ipynb) | Section 16 |
+| 4 | [Error and Exception Handling](Error_and_exception_handling.ipynb) | Section 17 |
+| 5 | [File Handling](File_handling.ipynb) | Section 18 |
+
+Below is an outline of the key topics covered:
 
 ## 1. Python Fundamentals concepts
 - **Print Function**: How to display output in Python.
@@ -115,6 +125,26 @@ This repository provides an introduction to Python programming, covering essenti
 - **Editing**: Update or delete elements.
 - **Operations**: Perform list, tuple, or dictionary-specific operations.
 - **Functions**: Explore built-in functions like `len()`, `append()`, `pop()`, `keys()`, and `values()`.
+
+## 16. Functions
+- **Definition and Calling**: Syntax, naming rules, built-in and user-defined functions.
+- **Local and Global Variables**: Where a variable can be used, and the `global` keyword.
+- **Return Statement**: Send a result back to the caller.
+- **Parameters and Arguments**: Positional and default arguments.
+- **Variable-Length Arguments**: `*args` and `**kwargs`.
+- **Lambda Functions**: Small functions in one line.
+
+## 17. Error and Exception Handling
+- **Types of Errors**: Syntax, logic and runtime errors.
+- **Common Exceptions**: `NameError`, `IndexError`, `ModuleNotFoundError`, `ZeroDivisionError`, `ValueError`.
+- **Handling**: `try`, multiple `except` blocks, `else` and `finally`.
+- **Unit Test**: Catch a logic error with `unittest`.
+
+## 18. File Handling
+- **Modes**: Read, write, append, create, text and binary.
+- **Reading**: `read()`, `readline()`, `readlines()` and looping over lines.
+- **Writing**: `write()`, `writelines()` and append.
+- **Managing Files**: The `with` statement, closing and deleting files.
 
 ---
 
